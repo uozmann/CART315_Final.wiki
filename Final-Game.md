@@ -113,3 +113,60 @@ If I will continue working on the prototype, I would change the following:
 1. Add animations when collecting the items.
 2. Add new worlds with difficulty difference: such as a starter world, a medium world, and an expert world.
 3. Adjust the flying mode, so that player will not have to use all their mental energy to fly in the underground level.
+
+
+# Iteration 3: World levels and UI
+## Design hypothesis
+As I observed with Owen from the last playtest, new players to this game expressed some degree of difficulty in finding and interacting with game objects while old players have a fluid flow when playing the game. With this prototype, I would like to evaluate if integrating game objects one by one (separating the dream world into levels) will provide better guidance to the player while still conserving the open-world quality. 
+> In order to test my hypothesis, I implemented the world layer concept where at first, only the assistant can be interacted with. Once the dialogue is completed, other interactive elements of the world are shown (such as the flowers and the stepper platforms). To help leverage the amount of conversation with the NPCs, a player's profile (with lifebar and collection count) is added, which gives a clue about the difference between flowers (mental energy) and red rocks (keys).
+
+
+## Questions for playtest:
+1. What do the environmental changes created by unlocking a new world layer makes you feel?
+2. How hard do you find the game?
+3. Is the UI understandable?
+4. Any other recommendations?
+
+
+## Notes from playtest:
+**Jack:** Went to the key without creating lilypad. Unlocked the underground but decided to stay on top for a while. Jumped to the underground by accident. Try to run to the top, but failed, then saw assistant 02, talked with the Npc and tried pressing f for the first time. Flew to the top and finished the game. Thinks the style of the models is good, makes it easy to see the difference to see objects. Likes the background.
+> Response to questions:
+Thinks the Npc helps, but also because he played a lot of platformers so it is intuitive to collect items and find a direction.
+ 
+**Max:** Talked to assistant 01. Talked to the test Npc. Collected a key, and went underground, talked to the NPC then created lilypads to go to the top. Did not read what assistant 02 said about the flying mode. Went down again, knew the fly mode, and collected the last key. 
+> Response to questions:
+Likes talking to the NPC, separates the narrative and interactive part. >>Spot bug: on fly mode, should set the speed to 0 too when talking to the NPC.
+
+**Lucien:** Explored first the platform without talking to the NPC, find a few lily blossoms, then talked to the NPC. Took the first key without creating lilypads. Then stayed on top and got the second lilypad. On the second game cycle, hesitated to go down.
+> Response to questions:
+Suggested doing an animation when instantiating lilypads.
+Suggest making a platform on the underground to tell the player to go there.
+
+**Alex:** Talked to the NPC and went on top by creating lilypads. Collected the key, then went down and talked to the assistant 02. Did not get flying mode at first, because did not know flying mode activates only after player has not creative energy. Found the flying mode after talking with assistant 02 again.
+> Response to questions:
+Thinks it is weird to fly after creating lilypad. When instantiating the lilypad, could add a paint quality. Have the lilypads melt after a certain time. 
+
+**Felicia:** talked to the NPC, although instinctively decided to click on it. Then collected the first key and decided to stay on top. Fell on the underground by accident. Talked to the second assistant and went on top. Collected the second key and finished the game. On the second try, found the test NPC. When on top, did not purposely go to the underground this time. Likes the cartoon feel.
+> Response to questions:
+Thinks the UI could be more evident. Would be nicer to have an interaction button for the Npc so that it does not trigger the text again by accident. Suggest a different button to fly, because could collect all items and then have to spend all of the energy to be able to fly.
+
+**Paola:** Talked to the virtual assistant, collected flowers, and collected the first key. From the first key's location, created lilypads to reach the second key's platform. All this without needing to go to the underground and succeed the game. On second try, did the same thing, but jumped to the underground by accident. Talked to the Npc, but decided to run to the top instead of flying.
+> Response to questions:
+Thinks the npc is useful, especially on the underground NPC, because otherwise could not know what to do. Suggested to make the flying condition more obvious.
+
+**Margaret:** Talked to assistant and test NPC right off the bat. Got the first leaf(key) by creating lilypads, and went down. Talked to the assistant 02 and flew to the top.
+> Response to questions:
+Thinks talking to the Npc is useful, and makes it clear. Thinks the underground level is too easy. Could add a time limit once you get to the underground. Does check the ui to see how many points has collected. Agreed that the Npc can talk once and not after on the same level.
+
+
+## Reflection on the result of playtest:
+Overall, adding NPCs in the open-world map did give the players more time to focus on seeking for keys, and compared to the initial prototype, this time all players were able to understand that by collecting lilyblossom, they earn creative energy which will allow them to create lilypads, which are platforms to allow them to reach the keys on higher levels. Some players had trouble flying once they were in the underground because they did not read carefully all the directives from assistant 02. From my observations, this is partially due to the lack of time, as when players reached the underground, most of them only have 1 minute to complete the game, thus they were not paying too much attention to the text. Another reason is that since the NPCs are only talking about rules, it can gets boring to read them, as they already did the same thing with assistant 01. 
+
+This shows that text elements are not the most powerful tool in the game to help players understand certain mechanisms. Having visual feedbacks is extremely important, as many playtesters expressed that having animation for interactions and property changes of certain game objects will direct them better. The dialogues can be useful, but when creating them, I should be careful to make them less boring. 
+
+## What did you learn? If you were to continue working on the prototype, what changes would you make?
+I learnt that directives shown in texts may not be the most "fun" to play, and it may not be as effective as I thought. As some part of the fun still stay in puzzle-solving, instead of telling what to do the players, I could hint at the potential of some objects and push the players to explore them.    
+If I will continue working on the prototype, I would change the following:
+1. Add a portal to go the underground that is unlocked by the key instead of just making the ground disappear, as some players are hesitant to go down once the ground disappeared.
+2. Make the conversation with the NPC more interesting, maybe there could be a storyline and talking with the NPC will reveal some aspects of the story.
+3. Make the level more difficult, mainly in the underground. Players should have quest(s) to do in the underground, instead of only needing to leave it.
