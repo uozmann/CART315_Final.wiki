@@ -129,15 +129,15 @@ As I observed with Owen from the last playtest, new players to this game express
 
 
 ## Notes from playtest:
-**Jack:** Went to the key without creating lilypad. Unlocked the underground but decided to stay on top for a while. Jumped to the underground by accident. Try to run to the top, but failed, then saw assistant 02, talked with the Npc and tried pressing f for the first time. Flew to the top and finished the game. Thinks the style of the models is good, makes it easy to see the difference to see objects. Likes the background.
+**Owen:** Layer 0: looked attentively at the instructions. On layer 1, was able to go to the key after a few tries. Liked the energy bar at the top. Loved the character control. Likes the background, thinks it goes well with the dream concept. On layer 2, expressed that the flying experience is really enjoyable, suggested to have the flying mode consuming some mental power. Expressed that the collectibles' amount could increase, so that the mental energy could grow faster.
 > Response to questions:
 Thinks the Npc helps, but also because he played a lot of platformers so it is intuitive to collect items and find a direction.
  
-**Max:** Talked to assistant 01. Talked to the test Npc. Collected a key, and went underground, talked to the NPC then created lilypads to go to the top. Did not read what assistant 02 said about the flying mode. Went down again, knew the fly mode, and collected the last key. 
+**Sarah:** Layer 0: proceeded through the conversation. Layer 1: collected flowers. Intuitively (fluidly) jumps and creates objects to reach the top key. Layer 2: went down to the underground, talked again with the NPCs, proceeded to fly around and found the second key.
 > Response to questions:
 Likes talking to the NPC, separates the narrative and interactive part. >>Spot bug: on fly mode, should set the speed to 0 too when talking to the NPC.
 
-**Lucien:** Explored first the platform without talking to the NPC, find a few lily blossoms, then talked to the NPC. Took the first key without creating lilypads. Then stayed on top and got the second lilypad. On the second game cycle, hesitated to go down.
+**Paola:** Likes the shadows in the sky. Thinks player should start at the red center. Thinks environmental changes indicate different levels in the game.
 > Response to questions:
 Suggested doing an animation when instantiating lilypads.
 Suggest making a platform on the underground to tell the player to go there.
