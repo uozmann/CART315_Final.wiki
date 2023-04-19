@@ -135,38 +135,44 @@ Thinks the Npc helps, but also because he played a lot of platformers so it is i
  
 **Sarah:** Layer 0: proceeded through the conversation. Layer 1: collected flowers. Intuitively (fluidly) jumps and creates objects to reach the top key. Layer 2: went down to the underground, talked again with the NPCs, proceeded to fly around and found the second key.
 > Response to questions:
-Likes talking to the NPC, separates the narrative and interactive part. >>Spot bug: on fly mode, should set the speed to 0 too when talking to the NPC.
+Positive comments about the environmental changes, thinks it adds to the concept of dream.
 
-**Paola:** Likes the shadows in the sky. Thinks player should start at the red center. Thinks environmental changes indicate different levels in the game.
+**Paola:** Layer 0: proceeded to read the conversation attentively again. On layer 1, commented that she likes the shadows in the sky. Thinks the player should start at the red center (the portal to the underground), as it is the nearest visual cue to the spawn point. On layer 2, was able to collect the other key.
 > Response to questions:
-Suggested doing an animation when instantiating lilypads.
-Suggest making a platform on the underground to tell the player to go there.
+Thinks environmental changes indicate different levels in the game and sets off a smooth introduction of the dream concept.
 
-**Alex:** Talked to the NPC and went on top by creating lilypads. Collected the key, then went down and talked to the assistant 02. Did not get flying mode at first, because did not know flying mode activates only after player has not creative energy. Found the flying mode after talking with assistant 02 again.
+**Alex:** Liked the graphic. First time playing. On layer 0, intuitively mouseclicked to see messages. Likes the story. Reached the underground and got the second key. Likes the toon-style shade, and the player's control. Commented that one thing that could be improved is to fix the camera zoom when player collides accidentally to an object. 
 > Response to questions:
-Thinks it is weird to fly after creating lilypad. When instantiating the lilypad, could add a paint quality. Have the lilypads melt after a certain time. 
+Likes the graphics of the new layers of the world. 
 
-**Felicia:** talked to the NPC, although instinctively decided to click on it. Then collected the first key and decided to stay on top. Fell on the underground by accident. Talked to the second assistant and went on top. Collected the second key and finished the game. On the second try, found the test NPC. When on top, did not purposely go to the underground this time. Likes the cartoon feel.
+**Max:** Layer 0: thinks the character looks like dofus* (?) Likes the small bites of text instead of the big chunks of texts. On layer 1, realized the red flower was for opening the gate to the underground. On layer 2, appreciated the flying mechanism because it allows the player to float around and get the flowers super fast (as compared to running). 
 > Response to questions:
-Thinks the UI could be more evident. Would be nicer to have an interaction button for the Npc so that it does not trigger the text again by accident. Suggest a different button to fly, because could collect all items and then have to spend all of the energy to be able to fly.
+Suggested having more evident visual cue as of which object is the key and which one is for mental energy. Suggested that the portal could have a sign on it that indicates which object will unlock the gate.
 
-**Paola:** Talked to the virtual assistant, collected flowers, and collected the first key. From the first key's location, created lilypads to reach the second key's platform. All this without needing to go to the underground and succeed the game. On second try, did the same thing, but jumped to the underground by accident. Talked to the Npc, but decided to run to the top instead of flying.
+**Falé** First time playing. Layer 0: passed through the dialogue pretty quick. Layer 1: learned how to create steppers by running around the flowers while pressing on the F key. Tried to jump on the stepper but could not reach the next stepper. Wandered around for a while to figure out that creating steppers will allow players to reach places impossible to reach otherwise. Did not find the key and did not unlocked layer 2.
 > Response to questions:
-Thinks the npc is useful, especially on the underground NPC, because otherwise could not know what to do. Suggested to make the flying condition more obvious.
-
-**Margaret:** Talked to assistant and test NPC right off the bat. Got the first leaf(key) by creating lilypads, and went down. Talked to the assistant 02 and flew to the top.
-> Response to questions:
-Thinks talking to the Npc is useful, and makes it clear. Thinks the underground level is too easy. Could add a time limit once you get to the underground. Does check the ui to see how many points has collected. Agreed that the Npc can talk once and not after on the same level.
+Thinks the changing environment feels like the dream where time and space are undefined. The view changes add a wanky quality to the scene, which is good as it illustrates the bizarre side of dreams. Suggested to increase the increment on the UI (for mental power), so less flowers will be needed to fill the bar, giving a better sense of reward.
 
 
 ## Reflection on the result of playtest:
-Overall, adding NPCs in the open-world map did give the players more time to focus on seeking for keys, and compared to the initial prototype, this time all players were able to understand that by collecting lilyblossom, they earn creative energy which will allow them to create lilypads, which are platforms to allow them to reach the keys on higher levels. Some players had trouble flying once they were in the underground because they did not read carefully all the directives from assistant 02. From my observations, this is partially due to the lack of time, as when players reached the underground, most of them only have 1 minute to complete the game, thus they were not paying too much attention to the text. Another reason is that since the NPCs are only talking about rules, it can gets boring to read them, as they already did the same thing with assistant 01. 
+Overall, the implementation of the levels (dream layers) did not help the players enormously in their platforming experience, but it helped to further elaborate to concept of the game (dream world). The players who excelled in the platforming part still excelled, and the players who have trouble connecting the creation of steppers with bridging a way to the platforms still experienced difficulty with the platforming experience. However, on this version, all players were able to at least reach two platforms by creating steppers. Due to the levels, all players were able to communicate with the assistant before going to the platforms, so no one had trouble understanding the use of flowers. Although they were forced to follow the steps of talking to the assistant >> explore the world, their interest side also vary a lot and had taken different paths/methods to reach the goal.
 
-This shows that text elements are not the most powerful tool in the game to help players understand certain mechanisms. Having visual feedbacks is extremely important, as many playtesters expressed that having animation for interactions and property changes of certain game objects will direct them better. The dialogues can be useful, but when creating them, I should be careful to make them less boring. 
+With the new UI, almost all players were able to find the mental power level, and thus understand that if nothing appears when pressing F, it is because the player run out of mental power (compared to previous UI, often ignored by most of the players). In summary, even though adding levels did not make the game easier, it did have a very positive impact on storytelling and solidifying the game's concept.
 
 ## What did you learn? If you were to continue working on the prototype, what changes would you make?
-I learnt that directives shown in texts may not be the most "fun" to play, and it may not be as effective as I thought. As some part of the fun still stay in puzzle-solving, instead of telling what to do the players, I could hint at the potential of some objects and push the players to explore them.    
-If I will continue working on the prototype, I would change the following:
-1. Add a portal to go the underground that is unlocked by the key instead of just making the ground disappear, as some players are hesitant to go down once the ground disappeared.
-2. Make the conversation with the NPC more interesting, maybe there could be a storyline and talking with the NPC will reveal some aspects of the story.
-3. Make the level more difficult, mainly in the underground. Players should have quest(s) to do in the underground, instead of only needing to leave it.
+I learnt that there are various ways to express the concept of the game, not everything related to the concept needs to be express by text or image, it can be shown through phenomenons, interaction and action-consequence correlation. For my game in particular, since it is not totally a dialogue-based game, having other elements that leverage the storytelling aspect in sequential order can be helpful to entertain players and keep their interest.   
+For the final game, I would change the following:
+1. Clean up the UI.
+2. Replace the placeholder models of lilypads with actual models. Replace player's model if there is time.
+3. Add an ending to the game.
+4. Refine the dialogues of the NPC and assistant.
+5. Hide the key in a less obvious place, so players can take their time to explore the entire environment.
+
+
+# Final Game: Farewell Erren
+## Implementations 
+1. Proper UI, title page, and ending.
+2. Proper assets, all modeled by myself except the player's model.
+3. Flowers going on the skeleton tree each time a flower on the ground has been collected (hinting at the relationship of the player with the host >> the more mental energy the player gains, the more lively the central tree becomes).
+4. Portal with a key carving on it (to hint at the relationship with the key).
+5. Refined the dialogues with the NPCs.
