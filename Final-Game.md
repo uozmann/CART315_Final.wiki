@@ -176,3 +176,4 @@ For the final game, I would change the following:
 3. Flowers going on the skeleton tree each time a flower on the ground has been collected (hinting at the relationship of the player with the host >> the more mental energy the player gains, the more lively the central tree becomes).
 4. Portal with a key carving on it (to hint at the relationship with the key).
 5. Refined the dialogues with the NPCs.
+6. Fixed bugs related to camera, scene transitions, and flying glitches.
